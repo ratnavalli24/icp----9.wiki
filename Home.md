@@ -1,14 +1,8 @@
 ICP 9 SUBMISSION
 
-NAME : SINDHUJA THOUTULA
-
-Class ID : "43"
-
-TECHNICAL PARTNER : RATNAVALLI AVASARALA
+NAME : RATNAVALLI AVASARALA
 
 Class ID : "2"
-
-Github url : https://github.com/ratnavalli24/icp----9/wiki
 
 1.Create a new collection (database table) in your Mlab account and add a user
 
