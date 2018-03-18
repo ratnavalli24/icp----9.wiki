@@ -31,4 +31,3 @@ Mongo Connection:
 Output Obtained:
 ![](https://github.com/ratnavalli24/icp----9/blob/master/Documentation/Output%20Obtained.PNG)
 
-Source Code:
