@@ -14,6 +14,8 @@ Class ID : "2"
 
 2.Create a document and insert in to the databaseThe document should have fields as User ID, First Name, Last Name, Mobile Number and City
 
+![](https://github.com/ratnavalli24/icp----9/blob/master/Documentation/Document.PNG)
+
 3.Perform a search on the database using the phone number and display the results.
 
 Code Screenshots : 
@@ -30,4 +32,10 @@ Mongo Connection:
 
 Output Obtained:
 ![](https://github.com/ratnavalli24/icp----9/blob/master/Documentation/Output%20Obtained.PNG)
+
+Search By Name:
+![](https://github.com/ratnavalli24/icp----9/blob/master/Documentation/searchuser.PNG)
+
+Search By Mobile:
+![](https://github.com/ratnavalli24/icp----9/blob/master/Documentation/searchmobile.PNG)
 
